@@ -1,0 +1,43 @@
+{
+  "$schema": "https://turborepo.com/schema.json",
+  "ui": "tui",
+  "globalDependencies": [".env", ".env.*"],
+  "globalEnv": [
+    "API_HOST",
+    "API_PORT",
+    "DATABASE_URL",
+    "EVENTS_WRITE_API_KEY",
+    "INTERNAL_API_URL",
+    "NEXT_PUBLIC_API_URL",
+    "NODE_ENV",
+    "PRICING_DEMAND_WEIGHT",
+    "PRICING_INVENTORY_WEIGHT",
+    "PRICING_TIME_WEIGHT",
+    "SEED_API_KEY",
+    "WEB_APP_ORIGIN"
+  ],
+  "tasks": {
+    "build": {
+      "dependsOn": ["^build"],
+      "inputs": ["$TURBO_DEFAULT$", ".env*"],
+      "outputs": ["dist/**", ".next/**", "!.next/cache/**"]
+    },
+    "lint": {
+      "dependsOn": ["^lint"]
+    },
+    "test": {
+      "dependsOn": ["^test"],
+      "outputs": ["coverage/**"]
+    },
+    "typecheck": {
+      "dependsOn": ["^typecheck"]
+    },
+    "dev": {
+      "cache": false,
+      "persistent": true
+    },
+    "clean": {
+      "cache": false
+    }
+  }
+}

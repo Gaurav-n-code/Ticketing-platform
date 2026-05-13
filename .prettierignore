@@ -1,0 +1,8 @@
+# Generated build artifacts and local-only files should stay out of formatting runs.
+.next
+.turbo
+coverage
+dist
+drizzle
+node_modules
+pnpm-lock.yaml

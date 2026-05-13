@@ -1,0 +1,14 @@
+# Docker build context exclusions for the local development images.
+node_modules
+.git
+.turbo
+.next
+dist
+coverage
+build
+out
+pnpm-debug.log*
+.DS_Store
+.env
+apps/*/node_modules
+packages/*/node_modules

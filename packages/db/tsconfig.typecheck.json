@@ -1,0 +1,10 @@
+{
+  "extends": "@repo/typescript-config/node.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "rootDir": ".",
+    "tsBuildInfoFile": "node_modules/.cache/tsconfig.typecheck.tsbuildinfo"
+  },
+  "include": ["src/**/*.ts", "drizzle.config.ts", "load-env.d.mts"],
+  "exclude": ["dist", "node_modules"]
+}
